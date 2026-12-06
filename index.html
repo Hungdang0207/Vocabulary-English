@@ -194,7 +194,7 @@ th:nth-child(3),td.c3,th:nth-child(6),td.c6{display:none}
   <div class="toolbar"><h2 style="margin-right:auto">Bảng từ vựng</h2>
     <input type="search" id="tQ" placeholder="Tìm từ tiếng Anh hoặc nghĩa tiếng Việt" style="flex:1 1 240px" aria-label="Tìm từ">
     <select id="tTopic" aria-label="Chủ đề"></select>
-    <select id="tLv" aria-label="Trình độ"><option value="all">Mọi trình độ</option><option>A0</option><option>A1</option><option>A2</option></select>
+    <select id="tLv" aria-label="Trình độ"><option value="all">Mọi trình độ</option><option>A0</option><option>A1</option><option>A2</option><option>B1</option></select>
   </div>
   <p class="hint" id="tCount"></p>
   <div class="tablewrap"><table class="stack"><thead><tr><th></th><th>Từ</th><th>Loại</th><th>Nghĩa</th><th>Ví dụ</th><th>Trạng thái</th><th></th></tr></thead><tbody id="tBody"></tbody></table></div>
@@ -257,7 +257,13 @@ question|ˈkwestʃən|n|câu hỏi|Can I ask a question?|Tôi hỏi một câu �
 answer|ˈɑːnsə|n|câu trả lời|I know the answer.|Tôi biết câu trả lời.|A1
 understand|ˌʌndəˈstænd|v|hiểu|I don't understand this word.|Tôi không hiểu từ này.|A1
 repeat|rɪˈpiːt|v|nhắc lại|Could you repeat that, please?|Bạn nhắc lại giúp tôi được không?|A1
-introduce|ˌɪntrəˈdjuːs|v|giới thiệu|Let me introduce myself.|Để tôi tự giới thiệu.|A2`,
+introduce|ˌɪntrəˈdjuːs|v|giới thiệu|Let me introduce myself.|Để tôi tự giới thiệu.|A2
+apologise|əˈpɒlədʒaɪz|v|xin lỗi, tạ lỗi|I want to apologise for being late.|Tôi muốn xin lỗi vì đến muộn.|B1
+opinion|əˈpɪnjən|n|ý kiến|In my opinion, it's a great idea.|Theo ý kiến của tôi, đó là ý hay.|B1
+suggest|səˈdʒest|v|đề xuất|I suggest we meet at six.|Tôi đề xuất chúng ta gặp lúc sáu giờ.|B1
+agree|əˈɡriː|v|đồng ý|I agree with you.|Tôi đồng ý với bạn.|B1
+explain|ɪkˈspleɪn|v|giải thích|Can you explain this rule?|Bạn giải thích quy tắc này được không?|B1
+polite|pəˈlaɪt|adj|lịch sự|He is always polite to everyone.|Anh ấy luôn lịch sự với mọi người.|B1`,
 gia:`family|ˈfæməli|n|gia đình|I love my family.|Tôi yêu gia đình mình.|A0
 mother|ˈmʌðə|n|mẹ|My mother is a teacher.|Mẹ tôi là giáo viên.|A0
 father|ˈfɑːðə|n|bố|My father cooks dinner.|Bố tôi nấu bữa tối.|A0
@@ -275,7 +281,13 @@ wife|waɪf|n|vợ|His wife sings very well.|Vợ anh ấy hát rất hay.|A1
 uncle|ˈʌŋkl|n|chú, bác, cậu|My uncle has a big dog.|Chú tôi có một con chó to.|A1
 aunt|ɑːnt|n|cô, dì|My aunt visits us every Sunday.|Dì tôi đến thăm chúng tôi mỗi Chủ nhật.|A1
 cousin|ˈkʌzn|n|anh chị em họ|My cousin is the same age as me.|Anh họ tôi bằng tuổi tôi.|A2
-relative|ˈrelətɪv|n|họ hàng|We visit our relatives at Tet.|Chúng tôi thăm họ hàng vào dịp Tết.|A2`,
+relative|ˈrelətɪv|n|họ hàng|We visit our relatives at Tet.|Chúng tôi thăm họ hàng vào dịp Tết.|A2
+relationship|rɪˈleɪʃnʃɪp|n|mối quan hệ|They have a close relationship.|Họ có mối quan hệ thân thiết.|B1
+generation|ˌdʒenəˈreɪʃn|n|thế hệ|Three generations live in this house.|Ba thế hệ sống trong ngôi nhà này.|B1
+raise|reɪz|v|nuôi nấng|She raised three children alone.|Cô ấy một mình nuôi ba đứa con.|B1
+elderly|ˈeldəli|adj|cao tuổi|We care for our elderly parents.|Chúng tôi chăm sóc bố mẹ già.|B1
+engaged|ɪnˈɡeɪdʒd|adj|đã đính hôn|My sister got engaged last week.|Chị tôi vừa đính hôn tuần trước.|B1
+support|səˈpɔːt|v|ủng hộ, hỗ trợ|My family always supports me.|Gia đình luôn ủng hộ tôi.|B1`,
 so:`one|wʌn|num|một|I have one cat.|Tôi có một con mèo.|A0
 two|tuː|num|hai|Two coffees, please.|Cho tôi hai cà phê.|A0
 ten|ten|num|mười|The shop opens at ten.|Cửa hàng mở lúc mười giờ.|A0
@@ -293,7 +305,13 @@ hundred|ˈhʌndrəd|num|một trăm|It costs a hundred dollars.|Nó giá một t
 hour|ˈaʊə|n|giờ, tiếng đồng hồ|The film is two hours long.|Bộ phim dài hai tiếng.|A1
 minute|ˈmɪnɪt|n|phút|Wait a minute, please.|Vui lòng đợi một phút.|A1
 early|ˈɜːli|adj|sớm|I get up early.|Tôi dậy sớm.|A1
-late|leɪt|adj|muộn|Don't be late!|Đừng đến muộn nhé!|A1`,
+late|leɪt|adj|muộn|Don't be late!|Đừng đến muộn nhé!|A1
+period|ˈpɪəriəd|n|khoảng thời gian|He lived there for a short period.|Anh ấy sống ở đó một thời gian ngắn.|B1
+recently|ˈriːsntli|adv|gần đây|I recently started a new job.|Gần đây tôi bắt đầu công việc mới.|B1
+frequently|ˈfriːkwəntli|adv|thường xuyên|She frequently travels for work.|Cô ấy thường xuyên đi công tác.|B1
+deadline|ˈdedlaɪn|n|hạn chót|The deadline is next Friday.|Hạn chót là thứ Sáu tuần sau.|B1
+schedule|ˈʃedjuːl|n|lịch trình|I have a busy schedule today.|Hôm nay tôi có lịch trình bận rộn.|B1
+percent|pəˈsent|n|phần trăm|About fifty percent of us agreed.|Khoảng năm mươi phần trăm chúng tôi đồng ý.|B1`,
 mau:`red|red|adj|màu đỏ|I have a red bag.|Tôi có một chiếc túi màu đỏ.|A0
 blue|bluː|adj|màu xanh dương|The sky is blue.|Bầu trời màu xanh.|A0
 green|ɡriːn|adj|màu xanh lá|Leaves are green.|Lá cây màu xanh lá.|A0
@@ -311,7 +329,13 @@ grey|ɡreɪ|adj|màu xám|It's a grey day.|Hôm nay trời xám xịt.|A1
 purple|ˈpɜːpl|adj|màu tím|I bought a purple shirt.|Tôi mua một chiếc áo màu tím.|A1
 circle|ˈsɜːkl|n|hình tròn|Draw a circle.|Hãy vẽ một hình tròn.|A1
 square|skweə|n|hình vuông|The box is a square.|Cái hộp hình vuông.|A1
-dark|dɑːk|adj|tối, sẫm|It is dark outside.|Bên ngoài trời tối.|A1`,
+dark|dɑːk|adj|tối, sẫm|It is dark outside.|Bên ngoài trời tối.|A1
+bright|braɪt|adj|sáng, rực rỡ|She wore a bright yellow dress.|Cô ấy mặc váy vàng rực.|B1
+pale|peɪl|adj|nhạt, xanh xao|His face looked pale.|Mặt anh ấy trông xanh xao.|B1
+shape|ʃeɪp|n|hình dáng|The cake has a heart shape.|Chiếc bánh có hình trái tim.|B1
+pattern|ˈpætn|n|hoa văn|I like the pattern on this shirt.|Tôi thích hoa văn trên chiếc áo này.|B1
+smooth|smuːð|adj|mịn, trơn|The table has a smooth surface.|Mặt bàn rất nhẵn.|B1
+rough|rʌf|adj|thô ráp|The wall feels rough.|Bức tường sờ thấy thô ráp.|B1`,
 an:`water|ˈwɔːtə|n|nước|Drink more water.|Hãy uống nhiều nước hơn.|A0
 rice|raɪs|n|cơm, gạo|We eat rice every day.|Chúng tôi ăn cơm mỗi ngày.|A0
 bread|bred|n|bánh mì|I eat bread for breakfast.|Tôi ăn bánh mì vào bữa sáng.|A0
@@ -329,7 +353,13 @@ dinner|ˈdɪnə|n|bữa tối|What's for dinner?|Tối nay ăn gì?|A0
 hungry|ˈhʌŋɡri|adj|đói|I'm very hungry.|Tôi đói lắm.|A0
 vegetable|ˈvedʒtəbl|n|rau củ|Eat your vegetables.|Ăn rau đi con.|A1
 delicious|dɪˈlɪʃəs|adj|ngon|This pho is delicious!|Món phở này ngon quá!|A1
-spicy|ˈspaɪsi|adj|cay|Is this food spicy?|Món này có cay không?|A2`,
+spicy|ˈspaɪsi|adj|cay|Is this food spicy?|Món này có cay không?|A2
+recipe|ˈresəpi|n|công thức nấu ăn|This is my grandmother's recipe.|Đây là công thức của bà tôi.|B1
+ingredient|ɪnˈɡriːdiənt|n|nguyên liệu|Rice is the main ingredient.|Gạo là nguyên liệu chính.|B1
+flavour|ˈfleɪvə|n|hương vị|I love the flavour of this soup.|Tôi thích hương vị món súp này.|B1
+fresh|freʃ|adj|tươi|We only use fresh vegetables.|Chúng tôi chỉ dùng rau tươi.|B1
+portion|ˈpɔːʃn|n|suất ăn|The portions here are big.|Suất ăn ở đây rất lớn.|B1
+vegetarian|ˌvedʒəˈteəriən|adj|ăn chay|My friend is vegetarian.|Bạn tôi ăn chay.|B1`,
 nha:`house|haʊs|n|ngôi nhà|This is my house.|Đây là nhà tôi.|A0
 home|hoʊm|n|nhà, tổ ấm|I'm at home.|Tôi đang ở nhà.|A0
 room|ruːm|n|căn phòng|My room is small.|Phòng tôi nhỏ.|A0
@@ -347,7 +377,13 @@ wall|wɔːl|n|bức tường|There is a clock on the wall.|Có một chiếc đ�
 garden|ˈɡɑːdn|n|khu vườn|We grow flowers in the garden.|Chúng tôi trồng hoa trong vườn.|A1
 clean|kliːn|v|lau dọn|I clean my room on Saturday.|Tôi dọn phòng vào thứ Bảy.|A1
 neighbour|ˈneɪbə|n|hàng xóm|Our neighbour is very kind.|Hàng xóm của chúng tôi rất tốt bụng.|A2
-furniture|ˈfɜːnɪtʃə|n|đồ nội thất|We need new furniture.|Chúng tôi cần đồ nội thất mới.|A2`,
+furniture|ˈfɜːnɪtʃə|n|đồ nội thất|We need new furniture.|Chúng tôi cần đồ nội thất mới.|A2
+apartment|əˈpɑːtmənt|n|căn hộ|We rent a small apartment.|Chúng tôi thuê một căn hộ nhỏ.|B1
+rent|rent|v|thuê|I rent a room near the university.|Tôi thuê phòng gần trường đại học.|B1
+repair|rɪˈpeə|v|sửa chữa|He repaired the broken door.|Anh ấy sửa cái cửa bị hỏng.|B1
+comfortable|ˈkʌmftəbl|adj|thoải mái|This sofa is very comfortable.|Chiếc sofa này rất thoải mái.|B1
+decorate|ˈdekəreɪt|v|trang trí|We decorated the room with flowers.|Chúng tôi trang trí phòng bằng hoa.|B1
+appliance|əˈplaɪəns|n|thiết bị gia dụng|A washing machine is a useful appliance.|Máy giặt là thiết bị gia dụng hữu ích.|B1`,
 truong:`school|skuːl|n|trường học|I walk to school.|Tôi đi bộ đến trường.|A0
 teacher|ˈtiːtʃə|n|giáo viên|Our teacher is friendly.|Cô giáo của chúng tôi rất thân thiện.|A0
 student|ˈstjuːdnt|n|học sinh, sinh viên|There are thirty students in my class.|Lớp tôi có ba mươi học sinh.|A0
@@ -365,7 +401,13 @@ office|ˈɒfɪs|n|văn phòng|He works in an office.|Anh ấy làm việc ở v�
 meeting|ˈmiːtɪŋ|n|cuộc họp|The meeting is at 3 pm.|Cuộc họp lúc 3 giờ chiều.|A1
 boss|bɒs|n|sếp|My boss is on holiday.|Sếp tôi đang đi nghỉ.|A2
 salary|ˈsæləri|n|tiền lương|She wants a higher salary.|Cô ấy muốn lương cao hơn.|A2
-colleague|ˈkɒliːɡ|n|đồng nghiệp|My colleagues are helpful.|Đồng nghiệp của tôi rất hay giúp đỡ.|A2`,
+colleague|ˈkɒliːɡ|n|đồng nghiệp|My colleagues are helpful.|Đồng nghiệp của tôi rất hay giúp đỡ.|A2
+degree|dɪˈɡriː|n|bằng cấp|She has a degree in business.|Cô ấy có bằng về kinh doanh.|B1
+experience|ɪkˈspɪəriəns|n|kinh nghiệm|He has five years of experience.|Anh ấy có năm năm kinh nghiệm.|B1
+apply|əˈplaɪ|v|ứng tuyển, nộp đơn|I applied for a job at a bank.|Tôi nộp đơn xin việc ở một ngân hàng.|B1
+interview|ˈɪntəvjuː|n|buổi phỏng vấn|I have an interview tomorrow.|Ngày mai tôi có buổi phỏng vấn.|B1
+manage|ˈmænɪdʒ|v|quản lý|She manages a team of ten people.|Cô ấy quản lý một nhóm mười người.|B1
+achieve|əˈtʃiːv|v|đạt được|He achieved his goal.|Anh ấy đã đạt được mục tiêu.|B1`,
 co:`head|hed|n|cái đầu|My head hurts.|Đầu tôi đau.|A0
 eye|aɪ|n|mắt|She has brown eyes.|Cô ấy có đôi mắt nâu.|A0
 ear|ɪə|n|tai|Rabbits have long ears.|Thỏ có đôi tai dài.|A0
@@ -383,7 +425,13 @@ medicine|ˈmedsn|n|thuốc|Take this medicine twice a day.|Uống thuốc này h
 healthy|ˈhelθi|adj|khoẻ mạnh|Fruit is healthy.|Trái cây tốt cho sức khoẻ.|A1
 headache|ˈhedeɪk|n|chứng đau đầu|I have a headache.|Tôi bị đau đầu.|A1
 pain|peɪn|n|cơn đau|I have a pain in my back.|Tôi bị đau lưng.|A2
-exercise|ˈeksəsaɪz|n|sự tập thể dục|Exercise makes you strong.|Tập thể dục giúp bạn khoẻ.|A2`,
+exercise|ˈeksəsaɪz|n|sự tập thể dục|Exercise makes you strong.|Tập thể dục giúp bạn khoẻ.|A2
+injury|ˈɪndʒəri|n|chấn thương|He missed the game due to an injury.|Anh ấy bỏ trận vì chấn thương.|B1
+symptom|ˈsɪmptəm|n|triệu chứng|A cough is a common symptom.|Ho là triệu chứng thường gặp.|B1
+recover|rɪˈkʌvə|v|hồi phục|She is recovering from the flu.|Cô ấy đang hồi phục sau bệnh cúm.|B1
+diet|ˈdaɪət|n|chế độ ăn|A healthy diet is important.|Chế độ ăn lành mạnh rất quan trọng.|B1
+stress|stres|n|căng thẳng|Too much stress is bad for you.|Quá nhiều căng thẳng có hại cho bạn.|B1
+allergic|əˈlɜːdʒɪk|adj|bị dị ứng|I'm allergic to peanuts.|Tôi bị dị ứng đậu phộng.|B1`,
 cx:`happy|ˈhæpi|adj|vui vẻ, hạnh phúc|I am happy today.|Hôm nay tôi vui.|A0
 sad|sæd|adj|buồn|Why are you sad?|Sao bạn buồn thế?|A0
 angry|ˈæŋɡri|adj|tức giận|Don't be angry with me.|Đừng giận tôi nhé.|A0
@@ -401,7 +449,13 @@ smile|smaɪl|v|mỉm cười|She always smiles.|Cô ấy luôn mỉm cười.|A1
 nervous|ˈnɜːvəs|adj|hồi hộp|I'm nervous before exams.|Tôi hồi hộp trước kỳ thi.|A2
 proud|praʊd|adj|tự hào|I'm proud of you.|Tôi tự hào về bạn.|A2
 calm|kɑːm|adj|bình tĩnh|Stay calm.|Hãy bình tĩnh.|A2
-lonely|ˈloʊnli|adj|cô đơn|He feels lonely in the city.|Anh ấy thấy cô đơn ở thành phố.|A2`,
+lonely|ˈloʊnli|adj|cô đơn|He feels lonely in the city.|Anh ấy thấy cô đơn ở thành phố.|A2
+anxious|ˈæŋkʃəs|adj|lo âu|I feel anxious before speaking.|Tôi thấy lo âu trước khi phát biểu.|B1
+disappointed|ˌdɪsəˈpɔɪntɪd|adj|thất vọng|I was disappointed with the result.|Tôi thất vọng với kết quả.|B1
+embarrassed|ɪmˈbærəst|adj|xấu hổ, ngượng|She felt embarrassed about her mistake.|Cô ấy thấy ngượng vì lỗi của mình.|B1
+confident|ˈkɒnfɪdənt|adj|tự tin|He is confident about the test.|Anh ấy tự tin về bài kiểm tra.|B1
+jealous|ˈdʒeləs|adj|ghen tị|Don't be jealous of others.|Đừng ghen tị với người khác.|B1
+grateful|ˈɡreɪtfl|adj|biết ơn|I'm grateful for your help.|Tôi biết ơn sự giúp đỡ của bạn.|B1`,
 dl:`car|kɑː|n|xe ô tô|My dad drives a car.|Bố tôi lái ô tô.|A0
 bus|bʌs|n|xe buýt|I go to work by bus.|Tôi đi làm bằng xe buýt.|A0
 bike|baɪk|n|xe đạp|I ride my bike to school.|Tôi đạp xe đến trường.|A0
@@ -419,7 +473,13 @@ travel|ˈtrævl|v|đi du lịch|I love to travel.|Tôi thích đi du lịch.|A1
 holiday|ˈhɒlədeɪ|n|kỳ nghỉ|Have a good holiday!|Chúc kỳ nghỉ vui vẻ!|A1
 far|fɑː|adj|xa|Is it far from here?|Chỗ đó có xa đây không?|A1
 passport|ˈpɑːspɔːt|n|hộ chiếu|Don't forget your passport.|Đừng quên hộ chiếu nhé.|A2
-luggage|ˈlʌɡɪdʒ|n|hành lý|My luggage is heavy.|Hành lý của tôi nặng.|A2`,
+luggage|ˈlʌɡɪdʒ|n|hành lý|My luggage is heavy.|Hành lý của tôi nặng.|A2
+journey|ˈdʒɜːni|n|chuyến đi|The journey took five hours.|Chuyến đi mất năm tiếng.|B1
+reservation|ˌrezəˈveɪʃn|n|đặt chỗ|I made a reservation for two.|Tôi đã đặt bàn cho hai người.|B1
+destination|ˌdestɪˈneɪʃn|n|điểm đến|Da Lat is a popular destination.|Đà Lạt là điểm đến được ưa chuộng.|B1
+tourist|ˈtʊərɪst|n|khách du lịch|Many tourists visit Hoi An.|Nhiều khách du lịch đến Hội An.|B1
+delay|dɪˈleɪ|n|sự chậm trễ|There was a delay at the airport.|Có sự chậm trễ ở sân bay.|B1
+abroad|əˈbrɔːd|adv|ở nước ngoài|She studied abroad for two years.|Cô ấy học ở nước ngoài hai năm.|B1`,
 tt:`sun|sʌn|n|mặt trời|The sun is hot.|Mặt trời nóng.|A0
 rain|reɪn|n|mưa|I like the sound of rain.|Tôi thích tiếng mưa.|A0
 hot|hɒt|adj|nóng|It's very hot in summer.|Mùa hè rất nóng.|A0
@@ -437,7 +497,13 @@ weather|ˈweðə|n|thời tiết|How's the weather today?|Hôm nay thời tiết
 river|ˈrɪvə|n|dòng sông|The river is very long.|Con sông rất dài.|A1
 mountain|ˈmaʊntən|n|ngọn núi|They climbed the mountain.|Họ đã leo lên ngọn núi.|A1
 season|ˈsiːzn|n|mùa|There are four seasons.|Có bốn mùa.|A1
-storm|stɔːm|n|cơn bão|A storm is coming tonight.|Đêm nay có bão.|A2`,
+storm|stɔːm|n|cơn bão|A storm is coming tonight.|Đêm nay có bão.|A2
+environment|ɪnˈvaɪrənmənt|n|môi trường|We must protect the environment.|Chúng ta phải bảo vệ môi trường.|B1
+pollution|pəˈluːʃn|n|ô nhiễm|Air pollution is a big problem.|Ô nhiễm không khí là vấn đề lớn.|B1
+flood|flʌd|n|lũ lụt|The flood destroyed many houses.|Lũ lụt phá hỏng nhiều ngôi nhà.|B1
+temperature|ˈtemprətʃə|n|nhiệt độ|The temperature is thirty degrees.|Nhiệt độ là ba mươi độ.|B1
+forecast|ˈfɔːkɑːst|n|dự báo|The forecast says it will rain.|Dự báo nói trời sẽ mưa.|B1
+wildlife|ˈwaɪldlaɪf|n|động vật hoang dã|The park is full of wildlife.|Công viên có nhiều động vật hoang dã.|B1`,
 dt:`go|ɡoʊ|v|đi|Let's go home.|Về nhà thôi.|A0
 come|kʌm|v|đến|Come here, please.|Lại đây nào.|A0
 eat|iːt|v|ăn|What do you want to eat?|Bạn muốn ăn gì?|A0
@@ -455,9 +521,15 @@ play|pleɪ|v|chơi|The kids play in the park.|Bọn trẻ chơi trong công viê
 cook|kʊk|v|nấu ăn|Can you cook?|Bạn biết nấu ăn không?|A1
 wait|weɪt|v|chờ đợi|Wait for me!|Chờ tôi với!|A1
 remember|rɪˈmembə|v|nhớ|I remember your face.|Tôi nhớ mặt bạn.|A1
-forget|fəˈɡet|v|quên|Don't forget your umbrella.|Đừng quên ô nhé.|A1`};
+forget|fəˈɡet|v|quên|Don't forget your umbrella.|Đừng quên ô nhé.|A1
+improve|ɪmˈpruːv|v|cải thiện|I want to improve my English.|Tôi muốn cải thiện tiếng Anh.|B1
+avoid|əˈvɔɪd|v|tránh|Try to avoid junk food.|Hãy cố tránh đồ ăn vặt.|B1
+decide|dɪˈsaɪd|v|quyết định|I decided to learn French.|Tôi quyết định học tiếng Pháp.|B1
+invite|ɪnˈvaɪt|v|mời|She invited me to her party.|Cô ấy mời tôi đến bữa tiệc.|B1
+recommend|ˌrekəˈmend|v|giới thiệu, khuyên|Can you recommend a good book?|Bạn giới thiệu cuốn sách hay được không?|B1
+prepare|prɪˈpeə|v|chuẩn bị|I'm preparing for my exam.|Tôi đang chuẩn bị cho kỳ thi.|B1`};
 const POS={n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ',phr:'cụm từ',num:'số từ'};
-const LV={A0:'Mới bắt đầu',A1:'Sơ cấp',A2:'Tiền trung cấp'};
+const LV={A0:'Mới bắt đầu',A1:'Sơ cấp',A2:'Tiền trung cấp',B1:'Trung cấp'};
 const W=[];
 for(const t of TOPICS)for(const l of RAW[t.k].split('\n')){const [w,ipa,pos,vi,ex,exv,lv]=l.split('|');W.push({id:w,w,ipa,pos,vi,ex,exv,lv,t:t.k})}
 const byId=Object.fromEntries(W.map(w=>[w.id,w]));
@@ -603,7 +675,7 @@ function progress(){const st=streak();let best=0,run=0;const keys=Object.keys(S.
 $('pTiles').innerHTML=[[st,'ngày liên tiếp'],[best,'chuỗi dài nhất'],[S.xp,'tổng XP'],[learned(),'từ đã nhớ'],[mastered(),'từ đã thuộc'],[W.filter(isDue).length,'từ đến hạn ôn']].map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
 const d=new Date();d.setDate(d.getDate()-((d.getDay()+6)%7)-17*7);let cells='';for(let i=0;i<18*7;i++){const k=dayKey(d),x=S.log[k]||0,f=x?Math.min(1,.25+.75*x/S.goal):0;const fut=d>new Date();cells+=`<i title="${k}: ${x} XP" style="${fut?'opacity:.25;':''}${f?`background:color-mix(in srgb,var(--leaf) ${Math.round(f*100)}%,var(--line))`:''}"></i>`;d.setDate(d.getDate()+1)}$('heat').innerHTML=cells;
 $('pTopics').innerHTML=TOPICS.map(t=>{const ws=W.filter(w=>w.t===t.k),k=ws.filter(w=>status(w)).length;return `<div class="trow"><span>${esc(t.n)}</span><span class="bar"><i style="width:${k/ws.length*100}%;background:${t.c}"></i></span><span class="hint" style="white-space:nowrap">${k}/${ws.length}</span></div>`}).join('');
-const B=[['Hạt mầm','Nhớ từ đầu tiên',learned()>=1],['Chồi non','Nhớ 25 từ',learned()>=25],['Cây xanh','Nhớ 100 từ',learned()>=100],['Khu vườn','Nhớ cả 216 từ',learned()>=216],['Bông đầu tiên','Thuộc 10 từ',mastered()>=10],['Đều đặn','Học 3 ngày liền',best>=3],['Bền bỉ','Học 7 ngày liền',best>=7],['Kiên trì','Học 30 ngày liền',best>=30],['Chăm chỉ','Đạt 1.000 XP',S.xp>=1000]];
+const B=[['Hạt mầm','Nhớ từ đầu tiên',learned()>=1],['Chồi non','Nhớ 25 từ',learned()>=25],['Cây xanh','Nhớ 100 từ',learned()>=100],['Khu vườn',`Nhớ cả ${W.length} từ`,learned()>=W.length],['Bông đầu tiên','Thuộc 10 từ',mastered()>=10],['Đều đặn','Học 3 ngày liền',best>=3],['Bền bỉ','Học 7 ngày liền',best>=7],['Kiên trì','Học 30 ngày liền',best>=30],['Chăm chỉ','Đạt 1.000 XP',S.xp>=1000]];
 $('badges').innerHTML=B.map(([n,d,g])=>`<div class="badge${g?' got':''}"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${g?'#ffc83a':'none'}" stroke="${g?'#c9940c':'currentColor'}" stroke-width="2" opacity="${g?1:.4}"/><path d="M20 30V18" stroke="${g?'#1f8f55':'currentColor'}" stroke-width="3" stroke-linecap="round"/><path d="M20 20c-6 0-9-4-9-8 5 0 9 3 9 8zM20 18c0-5 3-8 9-8 0 5-3 8-9 8z" fill="${g?'#1f8f55':'currentColor'}" opacity="${g?1:.4}"/></svg><b>${n}</b><br>${d}</div>`).join('');
 $('setGoal').value=S.goal;$('setAcc').value=S.accent;$('setRate').value=S.rate;$('setSnd').value=S.snd}
 $('setGoal').onchange=e=>{S.goal=+e.target.value;save();head()};
