@@ -170,7 +170,8 @@ th:nth-child(3),td.c3,th:nth-child(6),td.c6{display:none}
     <div class="garden" id="garden"><svg id="plant" viewBox="0 0 400 360" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Cây từ vựng của bạn"></svg><div class="gcap" id="gcap"></div></div>
   </div></div>
   <div class="wrap sec">
-    <div class="sechead"><div><h2>Hoặc chọn một chủ đề</h2></div><div id="lvChips" hidden></div></div>
+    <div class="sechead"><div><h2>Chọn chủ đề</h2><span class="hint" id="topicHint"></span></div>
+      <div class="chips" id="lvChips"></div></div>
     <div class="grid" id="topics"></div>
   </div>
 </section>
@@ -591,9 +592,10 @@ function home(){const h=new Date().getHours();const g=h<11?'Chào buổi sáng!'
 $('greet').textContent=t>=goal?`${g} Hôm nay bạn học xong rồi!`:`${g} Học vài từ mới nhé.`;
 $('sToday').textContent=t;$('sLearned').textContent=learned();$('sStreak').textContent=streak();
 const due=W.filter(isDue).length;$('goReview').textContent=due?`Ôn tập (${due} từ đến hạn)`:'Ôn tập';
-$('lvChips').innerHTML=[['all','Tất cả'],['A0','A0 · Mới bắt đầu'],['A1','A1 · Sơ cấp'],['A2','A2 · Tiền trung cấp']].map(([v,l])=>`<button class="chip" data-lv="${v}" aria-pressed="${S.level===v}">${l}</button>`).join('');
+$('lvChips').innerHTML=[['all','Tất cả'],['A0','A0 · Mới bắt đầu'],['A1','A1 · Sơ cấp'],['A2','A2 · Tiền trung cấp'],['B1','B1 · Trung cấp']].map(([v,l])=>`<button class="chip" data-lv="${v}" aria-pressed="${S.level===v}">${l}</button>`).join('');
 $('topics').innerHTML=TOPICS.map(t=>{const ws=W.filter(w=>w.t===t.k&&(S.level==='all'||w.lv===S.level)),k=ws.filter(w=>status(w)).length,ms=ws.filter(w=>status(w)===2).length;
-return `<button class="topic" data-t="${t.k}"><span class="tile" style="background:${t.c}">${esc(t.s)}</span><span><b>${esc(t.n)}</b><br><small>${k}/${ws.length} từ</small><span class="bar"><i style="width:${ws.length?Math.round(k/ws.length*100):0}%"></i></span></span></button>`}).join('');
+return `<button class="topic" data-t="${t.k}"><span class="tile" style="background:${t.c}">${esc(t.s)}</span><span><b>${esc(t.n)}</b><br><small>${ws.length} từ · ${k} đã học · ${ms} đã thuộc</small><span class="bar"><i style="width:${ws.length?Math.round(k/ws.length*100):0}%"></i></span></span></button>`}).join('');
+$('topicHint').textContent=`${W.length} từ thông dụng, kèm phiên âm, nghĩa và câu ví dụ`;
 plant()}
 $('lvChips').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(!b)return;S.level=b.dataset.lv;save();home()});
 $('topics').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;S.last=b.dataset.t;save();$('fcSrc').value=S.last;startCards(S.last);location.hash='the-hoc'});
