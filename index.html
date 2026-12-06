@@ -19,7 +19,7 @@
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Baloo 2","Be Vietnam Pro",sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,4.4vw,50px)}
+h1{font-size:clamp(30px,4vw,44px)}
 h2{font-size:30px}
 h3{font-size:21px}
 button,select,input{font:inherit;color:inherit}
@@ -140,21 +140,22 @@ td .i{color:var(--mute);font-size:14px}
 .done{text-align:center;padding:24px}
 .done .score{font:800 72px/1 "Baloo 2",sans-serif;color:var(--leaf)}
 kbd{font:600 12px system-ui;border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+th:nth-child(3),td.c3,th:nth-child(6),td.c6{display:none}
 @media (max-width:820px){.hero{grid-template-columns:1fr}.garden{max-width:420px;width:100%;margin:0 auto;aspect-ratio:10/7}.stats{margin:16px 0}.two{grid-template-columns:1fr}}
 @media (max-width:700px){.tabs{position:fixed;bottom:0;left:0;right:0;margin:0;background:var(--deep);justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));z-index:30}.tabs a{padding:8px 8px;font-size:13px}body{padding-bottom:70px}.toast{bottom:84px}.pill.x{display:none}.top .wrap{justify-content:space-between}}
-@media (max-width:600px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat b{font-size:26px}.opts{grid-template-columns:1fr}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:0}.stack td.c1{grid-row:span 3}.stack td.c3,.stack td.c4,.stack td.c5{grid-column:2}.stack td.c6{grid-row:1;grid-column:3}.stack td.c7{grid-row:2 / span 3;grid-column:3}.stack td.c2 .i{display:inline;margin-left:6px}}
+@media (max-width:600px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat b{font-size:26px}.opts{grid-template-columns:1fr}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:0}.stack td.c1{grid-row:span 3}.stack td.c4,.stack td.c5{grid-column:2}.stack td.c7{grid-row:1 / span 3;grid-column:3}.stack td.c2 .i{display:inline;margin-left:6px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="#trang-chu"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 26V13" stroke="#ffc83a" stroke-width="3" stroke-linecap="round"/><path d="M14 15C6 15 3 9 3 4c7 0 11 4 11 11z" fill="#6fd39a"/><path d="M14 13c0-6 4-10 11-10 0 6-4 10-11 10z" fill="#34b56d"/></svg>Vườn Từ</a>
   <nav class="tabs" id="tabs">
-    <a href="#trang-chu">Trang chủ</a><a href="#the-hoc">Thẻ học</a><a href="#luyen-tap">Luyện tập</a><a href="#bang-tu">Bảng từ</a><a href="#tien-do">Tiến độ</a>
+    <a href="#trang-chu">Học</a><a href="#luyen-tap">Luyện tập</a><a href="#bang-tu">Từ điển</a>
   </nav>
-  <div class="row" style="flex:none;gap:8px">
+  <a class="row" href="#tien-do" style="flex:none;gap:8px;text-decoration:none;color:inherit" aria-label="Xem tiến độ">
     <span class="pill" title="Chuỗi ngày học liên tiếp"><svg width="16" height="20" viewBox="0 0 16 20" aria-hidden="true"><path d="M8 0c1 4 7 6 7 12a7 7 0 0 1-14 0c0-3 2-5 3-6 0 2 1 3 2 3 0-3 0-6 2-9z" fill="#ff8a3d"/><path d="M8 9c1 2 4 3 4 6a4 4 0 0 1-8 0c0-2 2-3 2-3 1 1 1 1 2 1z" fill="#ffc83a"/></svg><span id="hStreak">0</span><span class="x">&nbsp;ngày</span></span>
     <span class="pill x" title="XP hôm nay / mục tiêu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.5" fill="none" stroke="#ffffff33" stroke-width="4"/><circle id="hRing" cx="11" cy="11" r="8.5" fill="none" stroke="#ffc83a" stroke-width="4" stroke-linecap="round" stroke-dasharray="53.4" stroke-dashoffset="53.4" transform="rotate(-90 11 11)"/></svg><span id="hXp">0/50 XP</span></span>
-  </div>
+  </a>
 </div></header>
 
 <main>
@@ -163,23 +164,13 @@ kbd{font:600 12px system-ui;border:1px solid var(--line);border-radius:5px;paddi
   <div class="band"><div class="wrap hero">
     <div>
       <h1 id="greet">Chào bạn! Hôm nay mình trồng thêm vài chiếc lá nhé.</h1>
-      <p>Mỗi từ bạn nhớ được sẽ thành một chiếc lá. Thuộc đủ 10 từ, cây nở thêm một bông hoa. Chỉ cần 5 phút mỗi ngày.</p>
-      <div class="stats">
-        <div class="stat"><b id="sToday">0</b><span>XP hôm nay</span></div>
-        <div class="stat"><b id="sLearned">0</b><span>từ đã nhớ</span></div>
-        <div class="stat"><b id="sStreak">0</b><span>ngày liên tiếp</span></div>
-      </div>
-      <div class="row">
-        <button class="btn sun" id="goLearn">Học từ mới</button>
-        <button class="btn ghost" id="goReview">Ôn tập</button>
-        <button class="btn ghost" id="goQuiz">Làm bài nhanh</button>
-      </div>
+      <div class="row" style="margin-top:22px"><button class="btn sun" id="goLearn" style="min-height:58px;font-size:19px;padding:12px 30px">Học tiếp</button><button class="btn ghost" id="goReview">Ôn tập</button></div>
+      <span id="sToday" hidden></span><span id="sLearned" hidden></span><span id="sStreak" hidden></span><button id="goQuiz" hidden></button>
     </div>
     <div class="garden" id="garden"><svg id="plant" viewBox="0 0 400 360" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Cây từ vựng của bạn"></svg><div class="gcap" id="gcap"></div></div>
   </div></div>
   <div class="wrap sec">
-    <div class="sechead"><div><h2>Chọn chủ đề</h2><span class="hint">216 từ thông dụng, kèm phiên âm, nghĩa và câu ví dụ</span></div>
-      <div class="chips" id="lvChips"></div></div>
+    <div class="sechead"><div><h2>Hoặc chọn một chủ đề</h2></div><div id="lvChips" hidden></div></div>
     <div class="grid" id="topics"></div>
   </div>
 </section>
@@ -187,14 +178,14 @@ kbd{font:600 12px system-ui;border:1px solid var(--line);border-radius:5px;paddi
 <!-- THẺ HỌC -->
 <section class="view" id="v-the-hoc"><div class="wrap">
   <div class="toolbar"><h2 style="margin-right:auto">Thẻ học</h2>
-    <label class="hint" for="fcSrc">Bộ thẻ</label><select id="fcSrc"></select></div>
+    <select id="fcSrc"></select></div>
   <div class="stage" id="fcStage"></div>
 </div></section>
 
 <!-- LUYỆN TẬP -->
 <section class="view" id="v-luyen-tap"><div class="wrap">
   <div class="toolbar"><h2 style="margin-right:auto">Luyện tập</h2>
-    <label class="hint" for="qSrc">Chủ đề</label><select id="qSrc"></select></div>
+    <select id="qSrc"></select></div>
   <div id="qStage"></div>
 </div></section>
 
@@ -525,12 +516,12 @@ $('gcap').textContent=n?`${n} lá từ vựng · ${F} bông hoa. ${F<7?`Thuộc 
 
 // ---------- home ----------
 function home(){const h=new Date().getHours();const g=h<11?'Chào buổi sáng!':h<14?'Chào buổi trưa!':h<18?'Chào buổi chiều!':'Chào buổi tối!';const t=today(),goal=+S.goal;
-$('greet').textContent=t>=goal?`${g} Mục tiêu hôm nay đã xong, vườn của bạn đang lớn.`:`${g} Còn ${goal-t} XP nữa là đạt mục tiêu hôm nay.`;
+$('greet').textContent=t>=goal?`${g} Hôm nay bạn học xong rồi!`:`${g} Học vài từ mới nhé.`;
 $('sToday').textContent=t;$('sLearned').textContent=learned();$('sStreak').textContent=streak();
 const due=W.filter(isDue).length;$('goReview').textContent=due?`Ôn tập (${due} từ đến hạn)`:'Ôn tập';
 $('lvChips').innerHTML=[['all','Tất cả'],['A0','A0 · Mới bắt đầu'],['A1','A1 · Sơ cấp'],['A2','A2 · Tiền trung cấp']].map(([v,l])=>`<button class="chip" data-lv="${v}" aria-pressed="${S.level===v}">${l}</button>`).join('');
 $('topics').innerHTML=TOPICS.map(t=>{const ws=W.filter(w=>w.t===t.k&&(S.level==='all'||w.lv===S.level)),k=ws.filter(w=>status(w)).length,ms=ws.filter(w=>status(w)===2).length;
-return `<button class="topic" data-t="${t.k}"><span class="tile" style="background:${t.c}">${esc(t.s)}</span><span><b>${esc(t.n)}</b><br><small>${ws.length} từ · ${k} đã học · ${ms} đã thuộc</small><span class="bar"><i style="width:${ws.length?Math.round(k/ws.length*100):0}%"></i></span></span></button>`}).join('');
+return `<button class="topic" data-t="${t.k}"><span class="tile" style="background:${t.c}">${esc(t.s)}</span><span><b>${esc(t.n)}</b><br><small>${k}/${ws.length} từ</small><span class="bar"><i style="width:${ws.length?Math.round(k/ws.length*100):0}%"></i></span></span></button>`}).join('');
 plant()}
 $('lvChips').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(!b)return;S.level=b.dataset.lv;save();home()});
 $('topics').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;S.last=b.dataset.t;save();$('fcSrc').value=S.last;startCards(S.last);location.hash='the-hoc'});
@@ -556,11 +547,11 @@ st.innerHTML=`<div class="prog"><span>${F.i+1}/${F.q.length}</span><span class="
 <div class="fc" id="fc" role="button" tabindex="0" aria-label="Thẻ từ ${esc(w.w)}, bấm để lật"><div class="fci">
 <div class="face front"><span class="tag">${w.lv} · ${POS[w.pos]}</span><div class="word">${esc(w.w)}</div><div class="ipa">/${esc(w.ipa)}/</div>
 <div class="row" style="justify-content:center"><button class="say" data-say="${esc(w.w)}" data-lang="en-GB">${SPK} Anh-Anh</button><button class="say" data-say="${esc(w.w)}" data-lang="en-US">${SPK} Anh-Mỹ</button></div>
-<div class="hint">Thử đoán nghĩa, rồi bấm vào thẻ để lật · <kbd>Space</kbd></div></div>
+<div class="hint">Bấm vào thẻ để xem nghĩa</div></div>
 <div class="face back"><span class="tag">${POS[w.pos]}</span><div class="mean">${esc(w.vi)}</div><div style="font-weight:700">${esc(w.w)} <span class="ipa">/${esc(w.ipa)}/</span></div><div class="ex">“${esc(w.ex)}”</div><div class="exv">${esc(w.exv)}</div><button class="say" data-say="${esc(w.ex)}">${SPK} Nghe câu ví dụ</button></div>
 </div></div>
-<div class="grade"><button class="btn red" id="gNo">Chưa nhớ <kbd style="color:#fff;border-color:#fff8">1</kbd></button><button class="btn" id="gOk">Nhớ rồi <kbd style="color:#fff;border-color:#fff8">2</kbd></button></div>
-<p class="hint" style="text-align:center">Từ “chưa nhớ” sẽ quay lại ngay trong lượt này. Từ đã nhớ sẽ hẹn ôn sau 1, 2, 4, 7 rồi 15 ngày.</p>`;
+<div class="grade"><button class="btn red" id="gNo">Chưa nhớ </button><button class="btn" id="gOk">Nhớ rồi </button></div>
+`;
 const fc=$('fc');fc.onclick=e=>{if(e.target.closest('.say'))return;fc.classList.toggle('flip')};
 $('gNo').onclick=()=>answerCard(false);$('gOk').onclick=()=>answerCard(true);
 setTimeout(()=>say(w.w),250)}
@@ -591,7 +582,7 @@ st.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if($('fb').innerHTML)r
 if(Q.mode==='listen'||Q.mode==='mean')setTimeout(()=>say(w.w),250)}
 function gain(n){const b=Q.combo>=3?2*Math.min(5,Q.combo-2):0;Q.xp+=n+b;addXP(n+b)}
 function result(w,ok){Q.total++;if(ok){Q.score++;Q.combo++;gain(10);beep(1)}else{Q.combo=0;Q.wrong.push(w);beep(0)}grade(w.id,ok);say(w.w);
-$('fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?pick(CHEER):pick(SOFT)}</b><span><b>${esc(w.w)}</b> /${esc(w.ipa)}/ · ${esc(w.vi)}</span><span>“${esc(w.ex)}” <span class="hint">${esc(w.exv)}</span></span><button class="btn" id="nx">Tiếp tục <kbd style="color:#fff;border-color:#fff8">Enter</kbd></button></div>`;
+$('fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?pick(CHEER):pick(SOFT)}</b><span><b>${esc(w.w)}</b> /${esc(w.ipa)}/ · ${esc(w.vi)}</span><span>“${esc(w.ex)}” <span class="hint">${esc(w.exv)}</span></span><button class="btn" id="nx">Tiếp tục </button></div>`;
 $('nx').onclick=()=>{Q.i++;drawQ()};$('nx').focus()}
 function endQ(){const pct=Math.round(Q.score/(Q.total||1)*100),stars=pct>=90?3:pct>=70?2:pct>=40?1:0;const msg=['Khởi đầu nào cũng khó. Làm lại một lần nữa nhé!','Bạn đang tiến bộ. Ôn lại các từ sai rồi thử lại!','Rất tốt! Chỉ còn vài từ nữa thôi.','Xuất sắc! Bạn nắm chắc nhóm từ này rồi.'][stars];
 $('qStage').innerHTML=`<div class="stage"><div class="panel done"><div class="row" style="justify-content:center;gap:4px;color:var(--sun)">${[0,1,2].map(i=>`<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="${i<stars?'#ffc83a':'var(--line)'}"/></svg>`).join('')}</div><div class="score">${pct}%</div><h3>${msg}</h3><p>${Q.score}/${Q.total} lượt đúng · +${Q.xp} XP</p>
